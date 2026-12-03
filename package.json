@@ -126,9 +126,5 @@
     "@babel/core": "^7.29.6",
     "vitepress/vite/rollup": "^4.59.0"
   },
-  "volta": {
-    "node": "20.19.4",
-    "yarn": "1.22.22"
-  },
   "packageManager": "yarn@1.22.22"
 }
